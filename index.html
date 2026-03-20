@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Sue Gardens — Nairobi Event Venue & Garden Photography</title>
+<meta name="description" content="Sue Gardens, River Drive Nairobi. A stunning outdoor garden venue for weddings, photoshoots, baby showers, and private events. Rated 4.8 stars. Book today."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --forest:   #1a3a2e;
+  --forest-2: #234d3d;
+  --forest-3: #2e6350;
+  --sage:     #5a8a70;
+  --sage-l:   #8ab89e;
+  --terra:    #c8714a;
+  --terra-l:  #d98b68;
+  --gold:     #c8a060;
+  --cream:    #faf7f2;
+  --cream-2:  #f3ede4;
+  --cream-3:  #ece3d5;
+  --warm:     #6b5a48;
+  --mist:     #8a7a6a;
+  --border:   rgba(90,138,112,.15);
+  --font-h:   'Libre Baskerville', serif;
+  --font-b:   'Nunito', sans-serif;
+  --ease:     cubic-bezier(.4,0,.2,1);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--cream);color:var(--forest);line-height:1.7;overflow-x:hidden}
+::selection{background:var(--terra);color:#fff}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-thumb{background:var(--sage);border-radius:2px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.container{max-width:1120px;margin:0 auto;padding:0 36px}
+.sp{padding:100px 0}
+.fu{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.fu.vis{opacity:1;transform:translateY(0)}
+.fu.d1{transition-delay:.1s}.fu.d2{transition-delay:.2s}.fu.d3{transition-delay:.3s}
+
+/* buttons */
+.btn-terra{display:inline-flex;align-items:center;gap:8px;background:var(--terra);color:#fff;padding:13px 28px;font-family:var(--font-b);font-size:13px;font-weight:600;letter-spacing:.5px;border:none;cursor:pointer;border-radius:3px;transition:background .2s,transform .2s;text-decoration:none}
+.btn-terra:hover{background:#b05e38;transform:translateY(-2px)}
+.btn-outline-terra{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--terra);border:1.5px solid var(--terra);padding:12px 26px;font-family:var(--font-b);font-size:13px;font-weight:600;cursor:pointer;border-radius:3px;transition:all .2s;text-decoration:none}
+.btn-outline-terra:hover{background:var(--terra);color:#fff}
+.btn-forest{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:#fff;padding:13px 28px;font-family:var(--font-b);font-size:13px;font-weight:600;border:none;cursor:pointer;border-radius:3px;transition:background .2s;text-decoration:none}
+.btn-forest:hover{background:var(--forest-2)}
+.btn-white{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--forest);padding:13px 28px;font-family:var(--font-b);font-size:13px;font-weight:600;border:none;cursor:pointer;border-radius:3px;transition:background .2s;text-decoration:none}
+.btn-white:hover{background:var(--cream)}
+
+/* section header */
+.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ey-line{width:24px;height:1.5px;background:var(--terra);flex-shrink:0}
+.ey-txt{font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--terra)}
+.sec-h2{font-family:var(--font-h);font-size:clamp(34px,4vw,50px);font-weight:700;line-height:1.1;color:var(--forest);margin-bottom:14px}
+.sec-h2 em{font-style:italic;color:var(--terra)}
+.sec-p{color:var(--warm);font-size:15px;font-weight:300;max-width:480px;line-height:1.85}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:300;transition:background .3s,box-shadow .3s}
+nav.solid{background:rgba(250,247,242,.97);backdrop-filter:blur(12px);box-shadow:0 2px 20px rgba(26,58,46,.08)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px}
+.nav-logo{cursor:pointer;text-decoration:none;display:flex;flex-direction:column}
+.nl-leaf{font-size:22px;line-height:1;margin-bottom:2px}
+.nl-main{font-family:var(--font-h);font-size:20px;color:#fff;line-height:1}
+nav.solid .nl-main{color:var(--forest)}
+.nl-sub{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:2px}
+nav.solid .nl-sub{color:var(--sage)}
+.nav-links{display:flex;align-items:center;gap:0;list-style:none}
+.nav-links a{padding:0 16px;height:70px;display:flex;align-items:center;font-size:12px;font-weight:600;letter-spacing:.5px;color:rgba(255,255,255,.8);text-decoration:none;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;cursor:pointer}
+nav.solid .nav-links a{color:var(--warm)}
+.nav-links a:hover,.nav-links a.active{color:var(--terra);border-bottom-color:var(--terra)}
+nav.solid .nav-links a:hover,nav.solid .nav-links a.active{color:var(--terra)}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none}
+.hbg span{display:block;width:22px;height:2px;background:#fff;border-radius:1px}
+nav.solid .hbg span{background:var(--forest)}
+
+#app{transition:opacity .2s}
+#app.fading{opacity:0}
+
+footer{background:var(--forest);padding:64px 0 0}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px}
+.ft-logo-name{font-family:var(--font-h);font-size:22px;color:#fff}
+.ft-logo-tag{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--sage-l);margin-top:4px}
+.ft-desc{color:rgba(255,255,255,.5);font-size:13px;font-weight:300;line-height:1.8;margin-top:14px;max-width:240px}
+.ft-col h4{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--sage-l);margin-bottom:16px;font-weight:600}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.ft-col a,.ft-col li{color:rgba(255,255,255,.5);font-size:13px;font-weight:300;text-decoration:none;cursor:pointer;transition:color .2s}
+.ft-col a:hover{color:var(--sage-l)}
+.ft-bot{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.ft-bot p{color:rgba(255,255,255,.3);font-size:12px}
+.ft-credit{color:rgba(90,138,112,.4)!important}
+
+.fg{display:flex;flex-direction:column;gap:5px;margin-bottom:14px}
+.fg label{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--warm)}
+.fg input,.fg select,.fg textarea{background:#fff;border:1.5px solid var(--border);color:var(--forest);padding:11px 14px;font-family:var(--font-b);font-size:14px;font-weight:400;border-radius:3px;outline:none;transition:border-color .2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--terra)}
+.fg textarea{resize:vertical}
+.fr2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+@media(max-width:1024px){.ft-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){
+  .nav-links,.nav-cta{display:none}
+  .hbg{display:flex}
+  nav.open .nav-links{display:flex;flex-direction:column;position:absolute;top:70px;left:0;right:0;background:var(--forest);padding:8px 0;gap:0}
+  nav.open .nav-links a{height:46px;padding-left:24px;color:rgba(255,255,255,.7);border-bottom:1px solid rgba(255,255,255,.06)}
+  .fr2{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="container nav-inner">
+    <div class="nav-logo" onclick="go('home')">
+      <div class="nl-main">Sue Gardens</div>
+      <div class="nl-sub">Event Venue & Garden · Nairobi</div>
+    </div>
+    <ul class="nav-links">
+      <li><a onclick="go('home')">Home</a></li>
+      <li><a onclick="go('events')">Events</a></li>
+      <li><a onclick="go('gallery')">Gallery</a></li>
+      <li><a onclick="go('contact')">Book a Visit</a></li>
+    </ul>
+    <button class="btn-terra nav-cta" onclick="go('contact')" style="font-size:12px;padding:10px 20px">Enquire Now</button>
+    <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div id="app"></div>
+
+<!-- ═══ HOME ═══ -->
+<template id="t-home">
+<style>
+.hero{height:100vh;min-height:680px;position:relative;display:flex;align-items:flex-end;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1800&q=85&fit=crop') center/cover no-repeat}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(26,58,46,.92) 0%,rgba(26,58,46,.5) 40%,rgba(26,58,46,.1) 100%)}
+.hero-con{position:relative;z-index:2;padding:0 0 72px;width:100%}
+.hero-inner{max-width:700px}
+.hero-eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.hero-eyebrow-line{width:36px;height:1px;background:var(--terra-l)}
+.hero-eyebrow-txt{font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--terra-l)}
+.hero h1{font-family:var(--font-h);font-size:clamp(50px,7.5vw,96px);font-weight:700;color:#fff;line-height:.92;letter-spacing:-1px;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--terra-l)}
+.hero-sub{color:rgba(255,255,255,.7);font-size:17px;font-weight:300;line-height:1.85;max-width:500px;margin-bottom:36px}
+.hero-acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero-scroll{position:absolute;right:48px;bottom:80px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.hs-arrow{width:1px;height:48px;background:rgba(255,255,255,.3);position:relative;overflow:hidden}
+.hs-arrow::after{content:'';position:absolute;top:-100%;left:0;width:100%;height:100%;background:#fff;animation:scrollLine 2s ease-in-out infinite}
+@keyframes scrollLine{to{top:200%}}
+.hs-label{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.4);writing-mode:vertical-rl;margin-top:8px}
+
+/* about strip */
+.about-strip{display:grid;grid-template-columns:1fr 1fr}
+.as-img{height:580px;overflow:hidden;position:relative}
+.as-img img{transition:transform .8s}
+.as-img:hover img{transform:scale(1.03)}
+.as-content{background:var(--cream-2);padding:80px 64px;display:flex;flex-direction:column;justify-content:center}
+.as-quote{font-family:var(--font-h);font-size:clamp(22px,2.5vw,32px);font-style:italic;color:var(--forest);line-height:1.4;margin:18px 0 24px;border-left:3px solid var(--terra);padding-left:20px}
+
+/* events grid */
+.events-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--cream-3)}
+.event-card{background:var(--cream);overflow:hidden;position:relative;cursor:pointer;transition:transform .3s}
+.event-card:hover{z-index:1;transform:scale(1.02)}
+.event-img{height:280px;overflow:hidden;position:relative}
+.event-img img{transition:transform .5s,filter .4s}
+.event-card:hover .event-img img{transform:scale(1.06);filter:brightness(.9) saturate(1.1)}
+.event-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(26,58,46,.6) 0%,transparent 60%)}
+.event-tag{position:absolute;bottom:16px;left:16px;background:var(--terra);color:#fff;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:4px 12px;border-radius:2px;z-index:1}
+.event-body{padding:22px 24px}
+.event-name{font-family:var(--font-h);font-size:20px;color:var(--forest);margin-bottom:6px}
+.event-desc{font-size:13px;color:var(--warm);font-weight:300;line-height:1.65}
+
+/* features */
+.features-band{background:var(--forest);padding:72px 0}
+.feat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.feat-item{padding:32px 28px;border-right:1px solid rgba(255,255,255,.06);text-align:center;transition:background .2s}
+.feat-item:last-child{border-right:none}
+.feat-item:hover{background:rgba(255,255,255,.04)}
+.feat-icon{font-size:32px;margin-bottom:14px}
+.feat-title{font-family:var(--font-h);font-size:17px;color:#fff;font-weight:700;margin-bottom:6px}
+.feat-desc{font-size:12px;color:rgba(255,255,255,.5);font-weight:300;line-height:1.6}
+
+/* gallery strip */
+.gal-strip{display:grid;grid-template-columns:repeat(6,1fr);height:220px;gap:2px}
+.gs-item{overflow:hidden;cursor:pointer}
+.gs-item img{filter:brightness(.8) saturate(.85);transition:transform .5s,filter .4s}
+.gs-item:hover img{transform:scale(1.06);filter:brightness(.95) saturate(1)}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev-card{background:#fff;border:1px solid var(--border);padding:28px;border-radius:4px;box-shadow:0 2px 16px rgba(26,58,46,.05)}
+.rev-stars{color:var(--terra);font-size:13px;margin-bottom:12px}
+.rev-txt{font-family:var(--font-h);font-size:15px;font-style:italic;color:var(--forest);line-height:1.75;margin-bottom:18px}
+.rev-name{font-size:13px;font-weight:600;color:var(--forest)}
+.rev-type{font-size:11px;color:var(--terra);font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-top:3px}
+
+/* cta */
+.cta-band{background:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1400&q=80&fit=crop') center/cover fixed;position:relative;padding:100px 0;text-align:center}
+.cta-band::before{content:'';position:absolute;inset:0;background:rgba(26,58,46,.85)}
+.cta-con{position:relative;z-index:1}
+
+@media(max-width:1024px){
+  .events-grid{grid-template-columns:1fr 1fr}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .feat-grid{grid-template-columns:1fr 1fr}
+  .about-strip{grid-template-columns:1fr}
+  .as-img{height:360px}
+  .gal-strip{grid-template-columns:repeat(3,1fr);height:auto}
+  .gs-item{height:160px}
+}
+@media(max-width:768px){
+  .hero-scroll{display:none}
+  .events-grid,.rev-grid{grid-template-columns:1fr}
+  .gal-strip{grid-template-columns:1fr 1fr}
+}
+</style>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-con">
+    <div class="hero-inner">
+      <div class="hero-eyebrow"><div class="hero-eyebrow-line"></div><div class="hero-eyebrow-txt">River Drive · Nairobi · ⭐ 4.8 Stars</div></div>
+      <h1>Where moments<br/>become <em>memories.</em></h1>
+      <p class="hero-sub">A stunning lush garden venue in Nairobi — for weddings, photoshoots, baby showers, bridal showers, and intimate private events. Beautiful greenery, serene terraces, peaceful atmosphere.</p>
+      <div class="hero-acts">
+        <button class="btn-terra" onclick="go('contact')">Enquire About Your Event →</button>
+        <button class="btn-white" onclick="go('gallery')">View Gallery</button>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="hs-arrow"></div><div class="hs-label">Scroll</div></div>
+</section>
+
+<!-- ABOUT STRIP -->
+<div class="about-strip">
+  <div class="as-img fu">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=900&q=80&fit=crop" alt="Sue Gardens green terraces"/>
+  </div>
+  <div class="as-content fu d1">
+    <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">About Sue Gardens</div></div>
+    <blockquote class="as-quote">"Lush, serene, and more beautiful every time you visit."</blockquote>
+    <p style="color:var(--warm);font-size:15px;font-weight:300;line-height:1.85;margin-bottom:16px">Nestled along River Drive in Nairobi, Sue Gardens is one of the city's most beloved outdoor spaces — a verdant sanctuary of terraced gardens, natural greenery, and peaceful surroundings that transforms any occasion into something truly special.</p>
+    <p style="color:var(--warm);font-size:15px;font-weight:300;line-height:1.85;margin-bottom:28px">Whether you're planning an intimate wedding ceremony, a professional photoshoot, or a relaxed birthday gathering, our gardens provide the perfect natural backdrop — no elaborate decoration required.</p>
+    <div style="display:flex;gap:32px;margin-bottom:28px">
+      <div><div style="font-family:var(--font-h);font-size:36px;color:var(--terra)">48+</div><div style="font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--mist)">Google Reviews</div></div>
+      <div><div style="font-family:var(--font-h);font-size:36px;color:var(--terra)">4.8</div><div style="font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--mist)">Star Rating</div></div>
+      <div><div style="font-family:var(--font-h);font-size:36px;color:var(--terra)">7</div><div style="font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--mist)">Days a Week</div></div>
+    </div>
+    <button class="btn-outline-terra" onclick="go('events')">View Our Events →</button>
+  </div>
+</div>
+
+<!-- EVENTS WE HOST -->
+<section class="sp" style="background:var(--cream)">
+  <div class="container">
+    <div class="sec-hdr fu" style="margin-bottom:48px;text-align:center">
+      <div class="eyebrow" style="justify-content:center"><div class="ey-line"></div><div class="ey-txt">What We Host</div></div>
+      <h2 class="sec-h2" style="text-align:center">Every occasion deserves<br/>a <em>beautiful backdrop</em></h2>
+    </div>
+    <div class="events-grid">
+      <div class="event-card fu">
+        <div class="event-img"><img loading="lazy" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600&q=80&fit=crop" alt="Weddings"/><span class="event-tag">Weddings</span></div>
+        <div class="event-body"><div class="event-name">Wedding Ceremonies & Receptions</div><div class="event-desc">Say your vows surrounded by nature. Our lush green terraces create a magical setting for outdoor wedding ceremonies and intimate receptions.</div></div>
+      </div>
+      <div class="event-card fu d1">
+        <div class="event-img"><img loading="lazy" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80&fit=crop" alt="Photoshoots"/><span class="event-tag">Photoshoots</span></div>
+        <div class="event-body"><div class="event-name">Photography & Videography</div><div class="event-desc">The greenery is simply amazing for photos. Our gardens are a favourite among professional photographers for portraits, events, and creative shoots.</div></div>
+      </div>
+      <div class="event-card fu d2">
+        <div class="event-img"><img loading="lazy" src="https://images.unsplash.com/photo-1533294455009-a77b7557d2d1?w=600&q=80&fit=crop" alt="Baby Showers"/><span class="event-tag">Baby Showers</span></div>
+        <div class="event-body"><div class="event-name">Baby Showers & Bridal Showers</div><div class="event-desc">Celebrate life's milestones in a serene, beautiful setting. Our garden spaces are perfect for intimate gatherings of 20–60 guests.</div></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px"><button class="btn-outline-terra" onclick="go('events')">View All Event Types →</button></div>
+  </div>
+</section>
+
+<!-- FEATURES BAND -->
+<div class="features-band">
+  <div class="container">
+    <div class="feat-grid fu">
+      <div class="feat-item"><div class="feat-icon">🌿</div><div class="feat-title">Lush Garden Setting</div><div class="feat-desc">Terraced gardens with natural greenery — no artificial decoration needed</div></div>
+      <div class="feat-item"><div class="feat-icon">📸</div><div class="feat-title">Perfect for Photography</div><div class="feat-desc">Stunning natural backdrops loved by photographers across Nairobi</div></div>
+      <div class="feat-item"><div class="feat-icon">🍽️</div><div class="feat-title">Catering Available</div><div class="feat-desc">In-house catering by the host Sue — quality food for your guests</div></div>
+      <div class="feat-item"><div class="feat-icon">🕊️</div><div class="feat-title">Peaceful & Private</div><div class="feat-desc">A calm, quiet setting away from the city noise — for any occasion</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY STRIP -->
+<div class="gal-strip">
+  <div class="gs-item"><img loading="lazy" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=400&q=75&fit=crop" alt="Garden"/></div>
+  <div class="gs-item"><img loading="lazy" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&q=75&fit=crop" alt="Wedding"/></div>
+  <div class="gs-item"><img loading="lazy" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=400&q=75&fit=crop" alt="Garden venue"/></div>
+  <div class="gs-item"><img loading="lazy" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=400&q=75&fit=crop" alt="Photoshoot"/></div>
+  <div class="gs-item"><img loading="lazy" src="https://images.unsplash.com/photo-1533294455009-a77b7557d2d1?w=400&q=75&fit=crop" alt="Event"/></div>
+  <div class="gs-item"><img loading="lazy" src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?w=400&q=75&fit=crop" alt="Garden party"/></div>
+</div>
+<div style="text-align:center;padding:22px 0;background:var(--forest)"><button class="btn-white" onclick="go('gallery')" style="font-size:12px">View Full Gallery →</button></div>
+
+<!-- REVIEWS -->
+<section class="sp" style="background:var(--cream-2)">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:48px" class="fu">
+      <div class="eyebrow" style="justify-content:center"><div class="ey-line"></div><div class="ey-txt">What People Say</div></div>
+      <h2 class="sec-h2" style="text-align:center">Loved by Nairobi's <em>event community</em></h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card fu"><div class="rev-stars">★★★★★</div><p class="rev-txt">"Beautiful and serene. Sue Gardens is just stunning — the green terraces are perfect for photos and the host Sue is such a kind, generous lady. Came back for a second time."</p><div class="rev-name">Verified Guest</div><div class="rev-type">Wedding Photography</div></div>
+      <div class="rev-card fu d1"><div class="rev-stars">★★★★★</div><p class="rev-txt">"Perfect for outdoor activities. The surrounding is calm and quiet, away from all the noise. I loved how naturally beautiful it is — we hardly needed any decoration for our event."</p><div class="rev-name">Verified Guest</div><div class="rev-type">Private Event</div></div>
+      <div class="rev-card fu d2"><div class="rev-stars">★★★★★</div><p class="rev-txt">"My experience was 10/10. The gardens are beautiful and well maintained. I've been there twice and it gets more beautiful every time. Cannot recommend Sue enough."</p><div class="rev-name">Verified Guest</div><div class="rev-type">Baby Shower</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="container cta-con fu">
+    <div class="eyebrow" style="justify-content:center"><div class="ey-line" style="background:var(--terra-l)"></div><div class="ey-txt" style="color:var(--terra-l)">Let's Make It Happen</div></div>
+    <h2 style="font-family:var(--font-h);font-size:clamp(36px,5vw,60px);color:#fff;font-weight:700;margin:12px 0 16px">Your event.<br/><em style="color:var(--terra-l)">Our gardens.</em></h2>
+    <p style="color:rgba(255,255,255,.7);font-size:16px;font-weight:300;max-width:460px;margin:0 auto 36px;line-height:1.8">Whether it's a wedding of 200 or a birthday brunch for 20, Sue Gardens is the backdrop your event deserves.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <button class="btn-terra" onclick="go('contact')">Enquire About Your Event →</button>
+      <button class="btn-white" onclick="go('gallery')">View Gallery</button>
+    </div>
+  </div>
+</div>
+</template>
+
+<!-- ═══ EVENTS ═══ -->
+<template id="t-events">
+<style>
+.ev-hero{background:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1400&q=80&fit=crop') center/cover;padding:160px 0 80px;position:relative}
+.ev-hero::before{content:'';position:absolute;inset:0;background:rgba(26,58,46,.78)}
+.ev-hero-con{position:relative;z-index:1}
+.bc{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:18px;cursor:pointer}
+.bc span{color:var(--terra-l)}
+.ev-list{display:flex;flex-direction:column;gap:48px;padding:72px 0}
+.ev-item{display:grid;grid-template-columns:460px 1fr;gap:60px;align-items:center}
+.ev-item.rev{grid-template-columns:1fr 460px}
+.ev-item.rev .ev-item-img{order:2}
+.ev-item.rev .ev-item-body{order:1}
+.ev-item-img{border-radius:6px;overflow:hidden;height:360px;position:relative}
+.ev-item-img img{transition:transform .6s}
+.ev-item-img:hover img{transform:scale(1.04)}
+.ev-tag{position:absolute;top:20px;left:20px;background:var(--terra);color:#fff;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:5px 14px;border-radius:2px}
+.ev-item-name{font-family:var(--font-h);font-size:30px;color:var(--forest);margin-bottom:10px}
+.ev-item-desc{color:var(--warm);font-size:15px;font-weight:300;line-height:1.85;margin-bottom:20px}
+.ev-details{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:24px}
+.ev-detail{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--warm);font-weight:400}
+@media(max-width:900px){
+  .ev-item,.ev-item.rev{grid-template-columns:1fr}
+  .ev-item.rev .ev-item-img{order:0}
+  .ev-item.rev .ev-item-body{order:0}
+  .ev-item-img{height:260px}
+}
+</style>
+<div class="ev-hero">
+  <div class="container ev-hero-con">
+    <div class="bc" onclick="go('home')">Home / <span>Events We Host</span></div>
+    <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt" style="color:var(--terra-l)">Our Space, Your Occasion</div></div>
+    <h1 style="font-family:var(--font-h);font-size:clamp(48px,6vw,80px);font-weight:700;color:#fff;line-height:.92;margin:12px 0 16px">Events We <em style="color:var(--terra-l)">Host</em></h1>
+    <p style="color:rgba(255,255,255,.65);font-size:16px;font-weight:300;max-width:500px;line-height:1.8">From intimate weddings to large celebrations, Sue Gardens creates the perfect natural setting for every occasion.</p>
+  </div>
+</div>
+<section style="background:var(--cream)">
+  <div class="container">
+    <div class="ev-list">
+      <div class="ev-item fu">
+        <div class="ev-item-img"><img loading="lazy" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80&fit=crop" alt="Weddings"/><span class="ev-tag">Weddings</span></div>
+        <div class="ev-item-body">
+          <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Perfect Weddings</div></div>
+          <div class="ev-item-name">Wedding Ceremonies & Receptions</div>
+          <div class="ev-item-desc">Sue Gardens provides one of Nairobi's most beautiful natural wedding settings. Lush terraced gardens, natural canopy, and peaceful surroundings create a romantic atmosphere that needs minimal decoration. Our space accommodates both intimate ceremonies and larger celebrations.</div>
+          <div class="ev-details">
+            <span class="ev-detail">👥 Up to 400 guests</span>
+            <span class="ev-detail">🌿 Outdoor & covered options</span>
+            <span class="ev-detail">🍽️ Catering available</span>
+          </div>
+          <button class="btn-terra" onclick="go('contact')">Enquire About Weddings →</button>
+        </div>
+      </div>
+      <div class="ev-item rev fu">
+        <div class="ev-item-img"><img loading="lazy" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=80&fit=crop" alt="Photoshoots"/><span class="ev-tag">Photography</span></div>
+        <div class="ev-item-body">
+          <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Photography & Film</div></div>
+          <div class="ev-item-name">Photography & Videography Shoots</div>
+          <div class="ev-item-desc">The greenery and natural light at Sue Gardens make it a photographer's dream. Professional photographers, influencers, families, and brands all come here for the stunning natural backdrops. Perfect for portraits, brand campaigns, fashion shoots, and more.</div>
+          <div class="ev-details">
+            <span class="ev-detail">🌅 Natural light all day</span>
+            <span class="ev-detail">📸 Multiple backdrop options</span>
+            <span class="ev-detail">🕐 Hourly & full-day rates</span>
+          </div>
+          <button class="btn-terra" onclick="go('contact')">Book a Shoot →</button>
+        </div>
+      </div>
+      <div class="ev-item fu">
+        <div class="ev-item-img"><img loading="lazy" src="https://images.unsplash.com/photo-1533294455009-a77b7557d2d1?w=800&q=80&fit=crop" alt="Baby Showers"/><span class="ev-tag">Celebrations</span></div>
+        <div class="ev-item-body">
+          <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Special Celebrations</div></div>
+          <div class="ev-item-name">Baby Showers, Bridal Showers & Birthdays</div>
+          <div class="ev-item-desc">Celebrate life's beautiful milestones in an equally beautiful setting. Sue Gardens is perfect for gatherings of 20–80 guests — intimate enough for meaningful conversation, spacious enough to move freely, and naturally gorgeous enough to need minimal setup.</div>
+          <div class="ev-details">
+            <span class="ev-detail">🎂 20–80 guests ideal</span>
+            <span class="ev-detail">🌸 Florals & décor support</span>
+            <span class="ev-detail">🍽️ Catering by Sue</span>
+          </div>
+          <button class="btn-terra" onclick="go('contact')">Plan Your Celebration →</button>
+        </div>
+      </div>
+      <div class="ev-item rev fu">
+        <div class="ev-item-img"><img loading="lazy" src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?w=800&q=80&fit=crop" alt="Corporate events"/><span class="ev-tag">Corporate</span></div>
+        <div class="ev-item-body">
+          <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Corporate & Team Events</div></div>
+          <div class="ev-item-name">Team Building & Corporate Gatherings</div>
+          <div class="ev-item-desc">Step out of the boardroom and into the garden. Sue Gardens is an inspired setting for team building days, company retreats, outdoor lunches, and corporate celebration events. Nature has a way of bringing people together — and our space makes it effortless.</div>
+          <div class="ev-details">
+            <span class="ev-detail">💼 Corporate packages available</span>
+            <span class="ev-detail">🌳 Outdoor team activities</span>
+            <span class="ev-detail">☕ Catering & refreshments</span>
+          </div>
+          <button class="btn-terra" onclick="go('contact')">Corporate Enquiry →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</template>
+
+<!-- ═══ GALLERY ═══ -->
+<template id="t-gallery">
+<style>
+.gal-hero{background:url('https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1400&q=80&fit=crop') center/cover;padding:160px 0 80px;position:relative}
+.gal-hero::before{content:'';position:absolute;inset:0;background:rgba(26,58,46,.75)}
+.gal-mosaic{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:280px;gap:3px}
+.gal-item{overflow:hidden;cursor:pointer;position:relative}
+.gal-item.tall{grid-row:span 2}
+.gal-item img{filter:brightness(.85) saturate(.9);transition:transform .5s,filter .4s}
+.gal-item:hover img{transform:scale(1.05);filter:brightness(.95) saturate(1)}
+.gal-ov{position:absolute;inset:0;background:rgba(200,113,74,0);display:flex;align-items:center;justify-content:center;transition:background .3s;font-size:28px;color:rgba(255,255,255,0);transition:all .3s}
+.gal-item:hover .gal-ov{background:rgba(200,113,74,.2);color:#fff}
+@media(max-width:768px){
+  .gal-mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .gal-item.tall{grid-row:span 1;height:200px}
+  .gal-item{height:200px}
+}
+</style>
+<div class="gal-hero">
+  <div class="container" style="position:relative;z-index:1">
+    <div class="bc" onclick="go('home')">Home / <span>Gallery</span></div>
+    <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt" style="color:var(--terra-l)">The Gardens</div></div>
+    <h1 style="font-family:var(--font-h);font-size:clamp(48px,6vw,80px);font-weight:700;color:#fff;line-height:.92;margin:12px 0 16px">Our <em style="color:var(--terra-l)">Gallery</em></h1>
+    <p style="color:rgba(255,255,255,.65);font-size:16px;font-weight:300;max-width:500px">A glimpse into the beauty of Sue Gardens — real events, real people, real memories.</p>
+  </div>
+</div>
+<section class="sp" style="background:var(--cream)">
+  <div class="container">
+    <div class="sec-hdr fu" style="margin-bottom:40px;text-align:center">
+      <div class="eyebrow" style="justify-content:center"><div class="ey-line"></div><div class="ey-txt">Beautiful Moments</div></div>
+      <h2 class="sec-h2" style="text-align:center">Every corner is<br/><em>photo-worthy</em></h2>
+    </div>
+  </div>
+  <div class="gal-mosaic fu">
+    <div class="gal-item tall"><img loading="lazy" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600&q=80&fit=crop" alt="Gardens"/><div class="gal-ov">⊕</div></div>
+    <div class="gal-item"><img loading="lazy" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600&q=80&fit=crop" alt="Wedding"/><div class="gal-ov">⊕</div></div>
+    <div class="gal-item"><img loading="lazy" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80&fit=crop" alt="Photoshoot"/><div class="gal-ov">⊕</div></div>
+    <div class="gal-item"><img loading="lazy" src="https://images.unsplash.com/photo-1533294455009-a77b7557d2d1?w=600&q=80&fit=crop" alt="Baby shower"/><div class="gal-ov">⊕</div></div>
+    <div class="gal-item"><img loading="lazy" src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?w=600&q=80&fit=crop" alt="Garden party"/><div class="gal-ov">⊕</div></div>
+    <div class="gal-item tall"><img loading="lazy" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=600&q=80&fit=crop" alt="Venue"/><div class="gal-ov">⊕</div></div>
+    <div class="gal-item"><img loading="lazy" src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?w=600&q=80&fit=crop" alt="Event"/><div class="gal-ov">⊕</div></div>
+    <div class="gal-item"><img loading="lazy" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600&q=80&fit=crop" alt="Garden"/><div class="gal-ov">⊕</div></div>
+  </div>
+  <div style="text-align:center;margin-top:28px;padding:0 0 72px"><button class="btn-terra" onclick="go('contact')">Book the Gardens for Your Event →</button></div>
+</section>
+</template>
+
+<!-- ═══ CONTACT ═══ -->
+<template id="t-contact">
+<style>
+.ct-hero{background:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1400&q=80&fit=crop') center/cover;padding:160px 0 80px;position:relative}
+.ct-hero::before{content:'';position:absolute;inset:0;background:rgba(26,58,46,.8)}
+.ct-inner{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.ct-info{background:var(--terra);padding:64px 52px}
+.ct-form-wrap{background:var(--cream-2);padding:64px 52px}
+.cd-lbl{font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:4px}
+.cd-val{font-size:14px;color:#fff;font-weight:300;line-height:1.5}
+.form-sub{width:100%;background:var(--terra);color:#fff;border:none;padding:14px;font-family:var(--font-b);font-size:13px;font-weight:600;border-radius:3px;cursor:pointer;transition:background .2s;margin-top:6px}
+.form-sub:hover{background:#b05e38}
+@media(max-width:768px){
+  .ct-inner{grid-template-columns:1fr}
+  .ct-info,.ct-form-wrap{padding:44px 28px}
+}
+</style>
+<div class="ct-hero">
+  <div class="container" style="position:relative;z-index:1">
+    <div class="bc" onclick="go('home')">Home / <span>Book a Visit</span></div>
+    <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt" style="color:var(--terra-l)">Get In Touch</div></div>
+    <h1 style="font-family:var(--font-h);font-size:clamp(48px,6vw,80px);font-weight:700;color:#fff;line-height:.92;margin:12px 0 16px">Plan your <em style="color:var(--terra-l)">event</em></h1>
+    <p style="color:rgba(255,255,255,.65);font-size:16px;font-weight:300;max-width:500px">Tell us about your event and we'll get back to you quickly to discuss availability, pricing, and what we can create together.</p>
+  </div>
+</div>
+<div class="ct-inner">
+  <div class="ct-info">
+    <h2 style="font-family:var(--font-h);font-size:36px;color:#fff;font-weight:700;margin-bottom:12px">Let's talk about your event</h2>
+    <p style="color:rgba(255,255,255,.8);font-size:15px;font-weight:300;line-height:1.8;margin-bottom:36px">We're friendly and responsive — tell us what you're planning and we'll guide you through the rest.</p>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div><div class="cd-lbl">Location</div><div class="cd-val">River Drive, Nairobi, Kenya</div></div>
+      <div><div class="cd-lbl">Phone / WhatsApp</div><div class="cd-val">+254 722 832 619</div></div>
+      <div><div class="cd-lbl">Open</div><div class="cd-val">Monday – Saturday: 7:00 AM – 8:00 PM<br/>Sunday: 7:00 AM – 8:00 PM</div></div>
+      <div><div class="cd-lbl">Best for</div><div class="cd-val">Weddings · Photoshoots · Baby Showers<br/>Bridal Showers · Birthday Parties · Corporate</div></div>
+    </div>
+    <div style="margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.2)">
+      <a href="https://wa.me/254722832619" target="_blank" class="btn-forest" style="background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:12px">WhatsApp Us Directly →</a>
+    </div>
+  </div>
+  <div class="ct-form-wrap">
+    <h3 style="font-family:var(--font-h);font-size:30px;color:var(--forest);margin-bottom:24px">Event Enquiry Form</h3>
+    <form id="evForm">
+      <div class="fr2">
+        <div class="fg"><label>Your Name</label><input type="text" placeholder="Full name" required/></div>
+        <div class="fg"><label>Phone / WhatsApp</label><input type="tel" placeholder="+254 7XX XXX XXX" required/></div>
+      </div>
+      <div class="fg"><label>Type of Event</label>
+        <select>
+          <option value="">Select event type...</option>
+          <option>Wedding Ceremony</option>
+          <option>Wedding Reception</option>
+          <option>Photography / Videography Shoot</option>
+          <option>Baby Shower</option>
+          <option>Bridal Shower</option>
+          <option>Birthday Party</option>
+          <option>Corporate Event / Team Building</option>
+          <option>Kids' Party</option>
+          <option>Family Gathering / Reunion</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="fr2">
+        <div class="fg"><label>Preferred Date</label><input type="date"/></div>
+        <div class="fg"><label>Expected Guests</label>
+          <select>
+            <option>10–30 guests</option>
+            <option>30–80 guests</option>
+            <option>80–150 guests</option>
+            <option>150–400 guests</option>
+            <option>Just a photoshoot (no guests)</option>
+          </select>
+        </div>
+      </div>
+      <div class="fg"><label>Tell Us About Your Event</label><textarea rows="4" placeholder="Tell us about your event, any specific requirements, whether you need catering, décor support, or have any questions..."></textarea></div>
+      <button type="submit" class="form-sub">Send Enquiry →</button>
+      <p style="text-align:center;font-size:12px;color:var(--mist);margin-top:10px">We reply within a few hours during business hours</p>
+    </form>
+  </div>
+</div>
+</template>
+
+<!-- ═══ FOOTER ═══ -->
+<template id="t-footer">
+<footer>
+  <div class="container">
+    <div class="ft-grid fu">
+      <div>
+        <div class="ft-logo-name">Sue Gardens</div>
+        <div class="ft-logo-tag">Event Venue & Garden · Nairobi</div>
+        <p class="ft-desc">Nairobi's most beautiful outdoor garden venue. Lush greenery, peaceful setting, catering available. Perfect for weddings, photoshoots, and every special occasion.</p>
+      </div>
+      <div class="ft-col"><h4>Navigate</h4><ul><li><a onclick="go('home')">Home</a></li><li><a onclick="go('events')">Events We Host</a></li><li><a onclick="go('gallery')">Gallery</a></li><li><a onclick="go('contact')">Book a Visit</a></li></ul></div>
+      <div class="ft-col"><h4>Events</h4><ul><li>Weddings</li><li>Photography Shoots</li><li>Baby Showers</li><li>Bridal Showers</li><li>Birthday Parties</li><li>Corporate Events</li></ul></div>
+      <div class="ft-col"><h4>Visit Us</h4><ul><li>River Drive, Nairobi</li><li><a href="tel:+254722832619">+254 722 832 619</a></li><li>Open 7 Days: 7am–8pm</li><li><a href="https://wa.me/254722832619" target="_blank">WhatsApp Us</a></li></ul></div>
+    </div>
+    <div class="ft-bot">
+      <p>© 2025 Sue Gardens. All rights reserved.</p>
+      <p class="ft-credit">✦ Demo built by Visuoscope Limited</p>
+    </div>
+  </div>
+</footer>
+</template>
+
+<script>
+let cur='home';const app=document.getElementById('app');
+function go(page){
+  if(page===cur&&app.innerHTML){window.scrollTo({top:0,behavior:'smooth'});return}
+  app.classList.add('fading');
+  setTimeout(()=>{
+    cur=page;const tpl=document.getElementById('t-'+page);const ft=document.getElementById('t-footer');
+    if(!tpl)return;app.innerHTML=tpl.innerHTML+ft.innerHTML;app.classList.remove('fading');
+    window.scrollTo({top:0,behavior:'instant'});updateNav();initPage(page);revealImgs();
+  },200);
+}
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('solid',window.scrollY>50||cur!=='home'));
+document.getElementById('hbg').addEventListener('click',()=>nav.classList.toggle('open'));
+function updateNav(){
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  const m={home:0,events:1,gallery:2,contact:3};const links=document.querySelectorAll('.nav-links a');
+  if(links[m[cur]])links[m[cur]].classList.add('active');
+  if(cur==='home')nav.classList.toggle('solid',window.scrollY>50);else nav.classList.add('solid');
+}
+function initPage(page){
+  setTimeout(()=>{
+    const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('vis'),i*80)});},{threshold:.07});
+    document.querySelectorAll('.fu').forEach(el=>obs.observe(el));
+  },50);
+  if(page==='contact'){
+    const form=document.getElementById('evForm');
+    if(form)form.addEventListener('submit',function(e){
+      e.preventDefault();const btn=this.querySelector('button[type="submit"]');
+      btn.textContent='✓ Enquiry received — Sue will be in touch soon!';btn.style.background='#1a6b30';btn.disabled=true;
+    });
+  }
+}
+function revealImgs(){
+  setTimeout(()=>{document.querySelectorAll('img').forEach(img=>{img.style.transition='opacity .4s';if(img.complete)img.style.opacity='1';else{img.style.opacity='0';img.onload=()=>img.style.opacity='1'}});},80);
+}
+go('home');
+</script>
+</body>
+</html>
